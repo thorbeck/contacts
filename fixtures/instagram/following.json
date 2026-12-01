@@ -1,0 +1,22 @@
+[
+  {
+    "title": "sample.alice",
+    "string_list_data": [
+      {
+        "href": "https://www.instagram.com/sample.alice/",
+        "value": "sample.alice",
+        "timestamp": 1700000000
+      }
+    ]
+  },
+  {
+    "title": "sample.bob",
+    "string_list_data": [
+      {
+        "href": "https://www.instagram.com/sample.bob/",
+        "value": "sample.bob",
+        "timestamp": "2024-01-01T00:00:00Z"
+      }
+    ]
+  }
+]

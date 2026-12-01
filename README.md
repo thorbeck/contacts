@@ -91,6 +91,36 @@ Implementation details should be evaluated against current requirements rather t
 
 Future features may inform architectural boundaries, but should not dictate premature implementation.
 
+## Initial CLI
+
+The initial implementation imports Instagram JSON relationship exports locally.
+It does not read ZIP archives or modify the original export.
+
+```text
+npm start -- import-instagram --following <path> [--followers <path> ...]
+```
+
+For example:
+
+```text
+npm start -- import-instagram ^
+  --following exports/instagram/connections/followers_and_following/following.json ^
+  --followers exports/instagram/connections/followers_and_following/followers_1.json
+```
+
+The CLI writes normalized JSON to stdout. It supports the conventional Instagram JSON array shape used by
+`following.json` and `followers_1.json`. The supported entries contain a username and, when available,
+a profile URL. No real names, phone numbers, or email addresses are inferred.
+
+Run synthetic tests with:
+
+```text
+npm test
+```
+
+Keep personal exports outside the repository or in a directory ignored by Git, such as `exports/`.
+Do not redirect generated contact output into tracked files.
+
 ## TODO
 
 The following capabilities are intentionally outside the initial MVP.

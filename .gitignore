@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+exports/
+downloads/
+generated/
+*.personal.json
+*.contacts.json
